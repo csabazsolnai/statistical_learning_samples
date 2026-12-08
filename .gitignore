@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Downloaded task data (not committed for now)
+tasks/store_demand_forecasting/data/
